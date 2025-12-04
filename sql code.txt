@@ -1,0 +1,5 @@
+SELECT TutorID, TutorName, COUNT(*)
+FROM Tutor
+GROUP BY TutorID, TutorName
+HAVING COUNT(*) > 1 
+The photo showing the result:
